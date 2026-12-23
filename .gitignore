@@ -1,0 +1,11 @@
+data/
+*.xlsx
+*.csv
+*.twb
+*.twbx
+*.hyper
+.env
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
