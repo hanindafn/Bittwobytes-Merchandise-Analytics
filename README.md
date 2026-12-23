@@ -2,7 +2,8 @@
 
 An end-to-end data analytics project exploring Shopee merchandise sales, product interest, and pricing opportunities from 2024–2026. Built with Python, pandas, and Tableau.
 
-**Interactive dashboard:** [Explore Product Interest on Tableau Public](https://public.tableau.com/views/BittwobytesMerchandiseSalesDashboard/ProductInterestDashboard?:language=en-GB)
+**Interactive dashboard:** [Explore Product Interest on Tableau Public](https://public.tableau.com/views/BittwobytesMerchandiseSalesDashboard/SalesDashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 
 ## Project Background
 
